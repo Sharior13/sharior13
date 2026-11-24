@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on: **[Luvista Music Player](https://github.com/Sharior13/luvista)**
 
-- 🌱 I’m currently learning: **[Intermediate Javascript](https://www.codecademy.com/learn/learn-intermediate-javascript)**
+- 🌱 I’m currently learning: **[React Framework](https://www.codecademy.com/learn/react-101)**
   
 - 👨‍💻 All of my projects are available **[here](https://github.com/Sharior13?tab=repositories)**
 
