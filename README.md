@@ -2,7 +2,7 @@
 <h1 align="center">Heyy, I'm Saurav Shrestha ✌️</h1>
 <h3 align="center">Student | Web Developer | Rookie Coder</h3>
 
-- 🔭 I’m currently working on: **[Markdown to HTML converter](https://github.com/Sharior13/md-to-html)**
+- 🔭 I’m currently working on: **[Movie Explorer App](https://github.com/Sharior13/movie-explorer)**
 
 - 🌱 I’m currently learning: **[React Framework](https://www.codecademy.com/learn/react-101)**
   
